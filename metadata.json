@@ -1,0 +1,6 @@
+{
+  "name": "Xtream Player",
+  "description": "A feature-rich Xtream Codes IPTV Player supporting Live TV, Movies, and Series with local persistence and favorites.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
